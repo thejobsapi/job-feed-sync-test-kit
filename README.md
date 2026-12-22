@@ -7,7 +7,7 @@ This small Python example from [The Jobs API](https://thejobsapi.com) lets you t
 ## Try it
 
 ```sh
-git clone https://github.com/codeser/job-feed-sync-test-kit.git
+git clone https://github.com/thejobsapi/job-feed-sync-test-kit.git
 cd job-feed-sync-test-kit
 python3 replay.py
 ```
