@@ -1,0 +1,13 @@
+country,seq,kind,job_id,title,employer,city,region,synthetic
+US,1,created,101,Software Engineer,Example Software Co,Austin,TX,True
+US,2,created,102,Registered Nurse,Example Health Co,Boston,MA,True
+US,3,updated,101,Senior Software Engineer,Example Software Co,Austin,TX,True
+US,4,expired,102,Registered Nurse,Example Health Co,Boston,MA,True
+US,5,created,103,Data Analyst,Example Analytics Co,Portland,OR,True
+US,6,excluded,103,Data Analyst,Example Analytics Co,Portland,OR,True
+CA,1,created,101,Software Developer,Example Canadian Software Co,Toronto,ON,True
+CA,2,created,104,Registered Nurse,Example Canadian Health Co,Vancouver,BC,True
+CA,3,updated,101,Senior Software Developer,Example Canadian Software Co,Toronto,ON,True
+CA,4,expired,104,Registered Nurse,Example Canadian Health Co,Vancouver,BC,True
+CA,5,created,105,Data Engineer,Example Canadian Data Co,Montreal,QC,True
+CA,6,updated,105,Senior Data Engineer,Example Canadian Data Co,Montreal,QC,True

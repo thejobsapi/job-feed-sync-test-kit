@@ -1,0 +1,12 @@
+{"country": "US", "seq": 1, "kind": "created", "job_id": 101, "title": "Software Engineer", "employer": "Example Software Co", "city": "Austin", "region": "TX", "synthetic": true}
+{"country": "US", "seq": 2, "kind": "created", "job_id": 102, "title": "Registered Nurse", "employer": "Example Health Co", "city": "Boston", "region": "MA", "synthetic": true}
+{"country": "US", "seq": 3, "kind": "updated", "job_id": 101, "title": "Senior Software Engineer", "employer": "Example Software Co", "city": "Austin", "region": "TX", "synthetic": true}
+{"country": "US", "seq": 4, "kind": "expired", "job_id": 102, "title": "Registered Nurse", "employer": "Example Health Co", "city": "Boston", "region": "MA", "synthetic": true}
+{"country": "US", "seq": 5, "kind": "created", "job_id": 103, "title": "Data Analyst", "employer": "Example Analytics Co", "city": "Portland", "region": "OR", "synthetic": true}
+{"country": "US", "seq": 6, "kind": "excluded", "job_id": 103, "title": "Data Analyst", "employer": "Example Analytics Co", "city": "Portland", "region": "OR", "synthetic": true}
+{"country": "CA", "seq": 1, "kind": "created", "job_id": 101, "title": "Software Developer", "employer": "Example Canadian Software Co", "city": "Toronto", "region": "ON", "synthetic": true}
+{"country": "CA", "seq": 2, "kind": "created", "job_id": 104, "title": "Registered Nurse", "employer": "Example Canadian Health Co", "city": "Vancouver", "region": "BC", "synthetic": true}
+{"country": "CA", "seq": 3, "kind": "updated", "job_id": 101, "title": "Senior Software Developer", "employer": "Example Canadian Software Co", "city": "Toronto", "region": "ON", "synthetic": true}
+{"country": "CA", "seq": 4, "kind": "expired", "job_id": 104, "title": "Registered Nurse", "employer": "Example Canadian Health Co", "city": "Vancouver", "region": "BC", "synthetic": true}
+{"country": "CA", "seq": 5, "kind": "created", "job_id": 105, "title": "Data Engineer", "employer": "Example Canadian Data Co", "city": "Montreal", "region": "QC", "synthetic": true}
+{"country": "CA", "seq": 6, "kind": "updated", "job_id": 105, "title": "Senior Data Engineer", "employer": "Example Canadian Data Co", "city": "Montreal", "region": "QC", "synthetic": true}

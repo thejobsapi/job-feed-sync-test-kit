@@ -1,0 +1,35 @@
+[
+  {
+    "country": "US",
+    "seq": 3,
+    "kind": "updated",
+    "job_id": 101,
+    "title": "Senior Software Engineer",
+    "employer": "Example Software Co",
+    "city": "Austin",
+    "region": "TX",
+    "synthetic": true
+  },
+  {
+    "country": "CA",
+    "seq": 3,
+    "kind": "updated",
+    "job_id": 101,
+    "title": "Senior Software Developer",
+    "employer": "Example Canadian Software Co",
+    "city": "Toronto",
+    "region": "ON",
+    "synthetic": true
+  },
+  {
+    "country": "CA",
+    "seq": 6,
+    "kind": "updated",
+    "job_id": 105,
+    "title": "Senior Data Engineer",
+    "employer": "Example Canadian Data Co",
+    "city": "Montreal",
+    "region": "QC",
+    "synthetic": true
+  }
+]
